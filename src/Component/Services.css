@@ -1,0 +1,26 @@
+.services-section {
+  background:#050b1f;
+}
+
+.service-card {
+  background: #1b1e35;
+  padding: 16px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  background: #292d4b;
+  transform: translateY(-3px);
+}
+
+.service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1.2rem;
+}

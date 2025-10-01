@@ -1,0 +1,146 @@
+.facts-section {
+  background:#050b1f;
+  color: #fff;
+  padding: 80px 20px;
+}
+
+.facts-faded-title {
+  font-size: 5rem;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.05);
+  position: absolute;
+  top: -30px;
+  left: 0;
+}
+
+.facts-main-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.facts-intro {
+  color: #bbb;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.facts-text {
+  padding: 0 40px;
+  margin-bottom: 40px;
+}
+
+.facts-video-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, #4a40f7, #1a1850);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.play-button {
+  font-size: 2rem;
+  background: #fff;
+  color: #4a40f7;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Stats Section */
+.facts-stats {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #1b1e35;
+  padding: 20px 30px;
+  border-radius: 12px;
+  text-align: center;
+  flex: 1;
+  min-width: 220px;
+  max-width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #9b5cff;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .facts-text {
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .facts-intro {
+    margin: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .facts-main-title {
+    font-size: 1.8rem;
+  }
+
+  .facts-faded-title {
+    font-size: 3.5rem;
+  }
+
+  .facts-video-circle {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .facts-main-title {
+    font-size: 1.5rem;
+  }
+
+  .facts-faded-title {
+    font-size: 2.5rem;
+  }
+
+  .facts-video-circle {
+    width: 160px;
+    height: 160px;
+  }
+
+  .play-button {
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+  }
+}

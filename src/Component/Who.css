@@ -1,0 +1,51 @@
+.who-section {
+  background-color:#050b1f;
+}
+
+.who-section h2 {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+
+/* Responsive typography */
+@media (max-width: 992px) {
+  .who-section h2 {
+    font-size: 1.7rem;
+  }
+}
+@media (max-width: 576px) {
+  .who-section h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.who-img {
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Tags */
+.badge-tag {
+  background: #1b1e35;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.badge-tag::before {
+  content: "✔";
+  color: #6c63ff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.badge-tag:hover {
+  background: #292d4b;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,83 @@
+
+.testimonials-section {
+  background: #050b1f;
+  color: #fff;
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+
+}
+
+.testimonials-faded-title {
+  font-size: 120px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.05);
+  text-align: center;
+  margin-bottom: -60px;
+  z-index: 0;
+  position: relative;
+}
+
+.testimonials-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Swiper Slider */
+.testimonials-slider {
+  padding-bottom: 40px;
+}
+
+.testimonial-card {
+  background: #0d1434;
+  border: 1px solid #1d265c;
+  border-radius: 10px;
+  padding: 40px;
+  min-height: 250px;
+  position: relative;
+  width:80%;
+  margin:0 50px;
+  
+}
+
+.quote {
+  font-size: 40px;
+  color: #feeb1a;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.testimonial-text {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: #cfd4e2;
+  margin-top: 30px;
+}
+
+.testimonial-name {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.testimonial-role {
+  font-size: 13px;
+  color: #a0a6c3;
+}
+
+/* Dots */
+.swiper-pagination-bullet {
+  background: #fff;
+  opacity: 0.4;
+}
+
+.swiper-pagination-bullet-active {
+  background: #feeb1a;
+  opacity: 1;
+}
